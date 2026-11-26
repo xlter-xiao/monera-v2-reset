@@ -1,0 +1,61 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Dependencies
+node_modules/
+
+# Expo & React Native
+.expo/
+.expo-shared/
+.metro-health-check*
+*.orig.*
+
+# Build Artifacts
+dist/
+web-build/
+build/
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+*.tsbuildinfo
+
+# Cache
+.cache/
+.eslintcache
+.parcel-cache/
+.turbo/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS-Generated Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
